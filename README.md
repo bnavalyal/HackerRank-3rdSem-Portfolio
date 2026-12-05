@@ -33,7 +33,9 @@ python test_all.py
 ## Accepted Submissions & Earned HackerRank Badges
 
 - **Public Profile:** [https://www.hackerrank.com/profile/bhoomikanavalyal](https://www.hackerrank.com/profile/bhoomikanavalyal)
-- **Current Badge:** Problem Solving — 1 Star (Bronze, 75/100 points)
+- **Earned Badges:**
+  - **Python:** 3 Stars (Silver Badge, 115 pts)
+  - **Problem Solving:** 1 Star (Bronze Badge, 75 pts)
 
 ![HackerRank Profile Badges](screenshots/profile-badges.png)
 
