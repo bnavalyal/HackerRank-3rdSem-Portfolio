@@ -33,4 +33,15 @@ python test_all.py
 ## Accepted Submissions & Earned HackerRank Badges
 
 - **Public Profile:** [https://www.hackerrank.com/profile/bhoomikanavalyal](https://www.hackerrank.com/profile/bhoomikanavalyal)
-- **Screenshots Directory:** [`screenshots/`](screenshots/) *(upload Accepted submission screenshots and 3-Star Badge screenshot from your HackerRank profile here).*
+- **Current Badge:** Problem Solving — 1 Star (Bronze, 75/100 points)
+
+![HackerRank Profile Badges](screenshots/profile-badges.png)
+
+### Problem Submission Screenshots
+| # | Problem | Screenshot |
+|---|---|---|
+| 1 | Diagonal Difference | ![01 Diagonal Difference](screenshots/01-diagonal-difference.png) |
+| 2 | Dynamic Array | ![02 Dynamic Array](screenshots/02-dynamic-array.png) |
+| 3 | Time Conversion | ![03 Time Conversion](screenshots/03-time-conversion.png) |
+| 4 | Compare the Triplets | ![04 Compare the Triplets](screenshots/04-compare-the-triplets.png) |
+| 5 | Sparse Arrays | ![05 Sparse Arrays](screenshots/05-sparse-arrays.png) |
